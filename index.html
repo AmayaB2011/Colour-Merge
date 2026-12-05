@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Favicon.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarina&display=swap" rel="stylesheet">
+    <title>Colour Merge</title>
+</head>
+<body>
+    <div id="game">
+        <h2 id="score">0</h2>
+        <div id="board">
+            <div id="box0" class="box"></div>
+            <div id="box1" class="box"></div>
+            <div id="box2" class="box"></div>
+            <div id="box3" class="box"></div>
+            <div id="box4" class="box"></div>
+            <div id="box5" class="box"></div>
+            <div id="box6" class="box"></div>
+            <div id="box7" class="box"></div>
+            <div id="box8" class="box"></div>
+            <div id="box9" class="box"></div>
+            <div id="box10" class="box"></div>
+            <div id="box11" class="box"></div>
+            <div id="box12" class="box"></div>
+            <div id="box13" class="box"></div>
+            <div id="box14" class="box"></div>
+            <div id="box15" class="box"></div>
+        </div>
+        <div id="bottom">
+            <div id="place0" class="place"></div>
+            <div id="place1" class="place"></div>
+            <div id="place2" class="place"></div>
+        </div>
+    </div>
+    <div id="gameOver" class="hide">
+        <div id="container">
+            <h1 id="gameOverTitle"><span style="color: #E53D73;">GAME</span><span style="color: #FFB33C;">OVER</span></h1>
+            <div id="scoreContainer">
+                <div class="scoreBox">
+                    <span>SCORE</span><span id="scoreText" style="color: #E53D73;"></span>
+                </div>
+                <div class="scoreBox">
+                    <span>BEST SCORE</span><span id="bestScoreText" style="color: #2d6cdf;"></span>
+                </div>
+            </div>
+            <button id="playAgain" onclick="resetGame()"><span class="play-icon">▶</span>PLAY AGAIN</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
