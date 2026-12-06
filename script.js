@@ -19,36 +19,18 @@ function createInnerPlace(parent, animate) {
         colours.push('#00B2A1');
         startingNumbers.push(4);
         startingNumbers.push(4);
-        console.log(colours);
-        console.log(startingNumbers);
     }
-    if (score >= 150 && !colours.includes('#F68530') && startingNumbers.filter(item => item === 4).length == 2) {
-        colours.push('#F68530');
+    if (score >= 150 && !colours.includes('#ED6E1B') && startingNumbers.filter(item => item === 4).length == 2) {
+        colours.push('#ED6E1B');
         startingNumbers.push(4);
-        console.log(colours);
-        console.log(startingNumbers);
     }
-    if (score >= 250 && startingNumbers.filter(item => item === 4).length == 3) {
-        startingNumbers.push(4);
-        console.log(colours);
-        console.log(startingNumbers);
-    }
-    if (score >= 350 && !colours.includes('#FF9E9E')) { 
-        colours.push('#FF9E9E'); 
-        console.log(colours);
-        console.log(startingNumbers);
-    }
-    if (score >= 450 && startingNumbers.includes(1)) {
-        startingNumbers = startingNumbers.filter(item => item !== 1);
-        console.log(colours);
-        console.log(startingNumbers);
-    }
+    if (score >= 250 && startingNumbers.filter(item => item === 4).length == 3) { startingNumbers.push(4); }
+    if (score >= 350 && !colours.includes('#FF9E9E')) { colours.push('#FF9E9E'); }
+    if (score >= 450 && startingNumbers.includes(1)) { startingNumbers = startingNumbers.filter(item => item !== 1); }
     if (score >= 600 && startingNumbers.filter(item => item === 2).length == 4) {
         for (let i = 0; i < 2; i++) {
             if (startingNumbers.indexOf(2) !== -1) { startingNumbers.splice(startingNumbers.indexOf(2), 1); }
         }
-        console.log(colours);
-        console.log(startingNumbers);
     }
     let innerPlace = document.createElement('div');
     innerPlace.classList.add('innerPlace');
